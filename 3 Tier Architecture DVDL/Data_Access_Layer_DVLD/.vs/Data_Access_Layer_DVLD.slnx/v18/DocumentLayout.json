@@ -1,0 +1,65 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\DR MOHAMMED ABO_HADHOUD\\Programming Adviced\\Course 19\\DVDL Project\\3 Tier Architecture DVDL\\Data_Access_Layer_DVLD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{01045666-B83A-43DF-A2A4-299D12E7553B}|Data_Access_Layer_DVLD.csproj|e:\\dr mohammed abo_hadhoud\\programming adviced\\course 19\\dvdl project\\3 tier architecture dvdl\\data_access_layer_dvld\\clspeopledatain_db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01045666-B83A-43DF-A2A4-299D12E7553B}|Data_Access_Layer_DVLD.csproj|solutionrelative:clspeopledatain_db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01045666-B83A-43DF-A2A4-299D12E7553B}|Data_Access_Layer_DVLD.csproj|E:\\DR MOHAMMED ABO_HADHOUD\\Programming Adviced\\Course 19\\DVDL Project\\3 Tier Architecture DVDL\\Data_Access_Layer_DVLD\\clsconnectionstring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01045666-B83A-43DF-A2A4-299D12E7553B}|Data_Access_Layer_DVLD.csproj|solutionrelative:clsconnectionstring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "clsPeopleDataIn_DB.cs",
+              "DocumentMoniker": "E:\\DR MOHAMMED ABO_HADHOUD\\Programming Adviced\\Course 19\\DVDL Project\\3 Tier Architecture DVDL\\Data_Access_Layer_DVLD\\clsPeopleDataIn_DB.cs",
+              "RelativeDocumentMoniker": "clsPeopleDataIn_DB.cs",
+              "ToolTip": "E:\\DR MOHAMMED ABO_HADHOUD\\Programming Adviced\\Course 19\\DVDL Project\\3 Tier Architecture DVDL\\Data_Access_Layer_DVLD\\clsPeopleDataIn_DB.cs",
+              "RelativeToolTip": "clsPeopleDataIn_DB.cs",
+              "ViewState": "AgIAALQAAAAAAAAAAAAowMQAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-07T00:54:39.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "clsConnectionString.cs",
+              "DocumentMoniker": "E:\\DR MOHAMMED ABO_HADHOUD\\Programming Adviced\\Course 19\\DVDL Project\\3 Tier Architecture DVDL\\Data_Access_Layer_DVLD\\clsConnectionString.cs",
+              "RelativeDocumentMoniker": "clsConnectionString.cs",
+              "ToolTip": "E:\\DR MOHAMMED ABO_HADHOUD\\Programming Adviced\\Course 19\\DVDL Project\\3 Tier Architecture DVDL\\Data_Access_Layer_DVLD\\clsConnectionString.cs",
+              "RelativeToolTip": "clsConnectionString.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-07T00:53:02.171Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

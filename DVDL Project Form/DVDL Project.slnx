@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../3 Tier Architecture DVDL/Business_Layer_DVLD/Business_Layer_DVLD.csproj" Id="233b0a11-55d0-475f-a0e6-346c6ce956e1" />
+  <Project Path="../3 Tier Architecture DVDL/Data_Access_Layer_DVLD/Data_Access_Layer_DVLD.csproj" Id="01045666-b83a-43df-a2a4-299d12e7553b" />
+  <Project Path="DVDL Project.csproj" Id="844c1618-5de5-446d-a37b-d6ae221008f1" />
+</Solution>

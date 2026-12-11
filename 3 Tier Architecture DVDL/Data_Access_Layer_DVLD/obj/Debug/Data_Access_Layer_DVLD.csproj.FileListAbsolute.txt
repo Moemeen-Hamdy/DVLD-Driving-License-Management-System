@@ -1,0 +1,6 @@
+E:\DR MOHAMMED ABO_HADHOUD\Programming Adviced\Course 19\DVDL Project\3 Tier Architecture DVDL\Data_Access_Layer_DVLD\bin\Debug\Data_Access_Layer_DVLD.dll
+E:\DR MOHAMMED ABO_HADHOUD\Programming Adviced\Course 19\DVDL Project\3 Tier Architecture DVDL\Data_Access_Layer_DVLD\bin\Debug\Data_Access_Layer_DVLD.pdb
+E:\DR MOHAMMED ABO_HADHOUD\Programming Adviced\Course 19\DVDL Project\3 Tier Architecture DVDL\Data_Access_Layer_DVLD\obj\Debug\Data_Access_Layer_DVLD.csproj.AssemblyReference.cache
+E:\DR MOHAMMED ABO_HADHOUD\Programming Adviced\Course 19\DVDL Project\3 Tier Architecture DVDL\Data_Access_Layer_DVLD\obj\Debug\Data_Access_Layer_DVLD.csproj.CoreCompileInputs.cache
+E:\DR MOHAMMED ABO_HADHOUD\Programming Adviced\Course 19\DVDL Project\3 Tier Architecture DVDL\Data_Access_Layer_DVLD\obj\Debug\Data_Access_Layer_DVLD.dll
+E:\DR MOHAMMED ABO_HADHOUD\Programming Adviced\Course 19\DVDL Project\3 Tier Architecture DVDL\Data_Access_Layer_DVLD\obj\Debug\Data_Access_Layer_DVLD.pdb

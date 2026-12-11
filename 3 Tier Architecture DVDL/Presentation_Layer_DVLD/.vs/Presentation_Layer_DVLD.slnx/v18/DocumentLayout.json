@@ -1,0 +1,81 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\DR MOHAMMED ABO_HADHOUD\\Programming Adviced\\Course 19\\DVDL Project\\3 Tier Architecture DVDL\\Presentation_Layer_DVLD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{01045666-B83A-43DF-A2A4-299D12E7553B}|..\\Data_Access_Layer_DVLD\\Data_Access_Layer_DVLD.csproj|e:\\dr mohammed abo_hadhoud\\programming adviced\\course 19\\dvdl project\\3 tier architecture dvdl\\data_access_layer_dvld\\clsapplicationtypedatain_db1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233B0A11-55D0-475F-A0E6-346C6CE956E1}|..\\Business_Layer_DVLD\\Business_Layer_DVLD.csproj|e:\\dr mohammed abo_hadhoud\\programming adviced\\course 19\\dvdl project\\3 tier architecture dvdl\\business_layer_dvld\\clsusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{359B3DE4-4E97-4DF9-8B70-1AC45FB09125}|Presentation_Layer_DVLD.csproj|e:\\dr mohammed abo_hadhoud\\programming adviced\\course 19\\dvdl project\\3 tier architecture dvdl\\presentation_layer_dvld\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{359B3DE4-4E97-4DF9-8B70-1AC45FB09125}|Presentation_Layer_DVLD.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 414,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "clsApplicationTypeDataIn_DB1.cs",
+              "DocumentMoniker": "E:\\DR MOHAMMED ABO_HADHOUD\\Programming Adviced\\Course 19\\DVDL Project\\3 Tier Architecture DVDL\\Data_Access_Layer_DVLD\\clsApplicationTypeDataIn_DB1.cs",
+              "RelativeDocumentMoniker": "..\\Data_Access_Layer_DVLD\\clsApplicationTypeDataIn_DB1.cs",
+              "ToolTip": "E:\\DR MOHAMMED ABO_HADHOUD\\Programming Adviced\\Course 19\\DVDL Project\\3 Tier Architecture DVDL\\Data_Access_Layer_DVLD\\clsApplicationTypeDataIn_DB1.cs",
+              "RelativeToolTip": "..\\Data_Access_Layer_DVLD\\clsApplicationTypeDataIn_DB1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-14T14:55:57.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "clsUsers.cs",
+              "DocumentMoniker": "E:\\DR MOHAMMED ABO_HADHOUD\\Programming Adviced\\Course 19\\DVDL Project\\3 Tier Architecture DVDL\\Business_Layer_DVLD\\clsUsers.cs",
+              "RelativeDocumentMoniker": "..\\Business_Layer_DVLD\\clsUsers.cs",
+              "ToolTip": "E:\\DR MOHAMMED ABO_HADHOUD\\Programming Adviced\\Course 19\\DVDL Project\\3 Tier Architecture DVDL\\Business_Layer_DVLD\\clsUsers.cs",
+              "RelativeToolTip": "..\\Business_Layer_DVLD\\clsUsers.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAuwF0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T19:37:56.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\DR MOHAMMED ABO_HADHOUD\\Programming Adviced\\Course 19\\DVDL Project\\3 Tier Architecture DVDL\\Presentation_Layer_DVLD\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\DR MOHAMMED ABO_HADHOUD\\Programming Adviced\\Course 19\\DVDL Project\\3 Tier Architecture DVDL\\Presentation_Layer_DVLD\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwDQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-07T00:58:07.264Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

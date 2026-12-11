@@ -1,0 +1,12 @@
+E:\DR MOHAMMED ABO_HADHOUD\Programming Adviced\Course 19\DVDL Project\3 Tier Architecture DVDL\Presentation_Layer_DVLD\bin\Debug\Presentation_Layer_DVLD.exe.config
+E:\DR MOHAMMED ABO_HADHOUD\Programming Adviced\Course 19\DVDL Project\3 Tier Architecture DVDL\Presentation_Layer_DVLD\bin\Debug\Presentation_Layer_DVLD.exe
+E:\DR MOHAMMED ABO_HADHOUD\Programming Adviced\Course 19\DVDL Project\3 Tier Architecture DVDL\Presentation_Layer_DVLD\bin\Debug\Presentation_Layer_DVLD.pdb
+E:\DR MOHAMMED ABO_HADHOUD\Programming Adviced\Course 19\DVDL Project\3 Tier Architecture DVDL\Presentation_Layer_DVLD\bin\Debug\Business_Layer_DVLD.dll
+E:\DR MOHAMMED ABO_HADHOUD\Programming Adviced\Course 19\DVDL Project\3 Tier Architecture DVDL\Presentation_Layer_DVLD\bin\Debug\Data_Access_Layer_DVLD.dll
+E:\DR MOHAMMED ABO_HADHOUD\Programming Adviced\Course 19\DVDL Project\3 Tier Architecture DVDL\Presentation_Layer_DVLD\bin\Debug\Business_Layer_DVLD.pdb
+E:\DR MOHAMMED ABO_HADHOUD\Programming Adviced\Course 19\DVDL Project\3 Tier Architecture DVDL\Presentation_Layer_DVLD\bin\Debug\Data_Access_Layer_DVLD.pdb
+E:\DR MOHAMMED ABO_HADHOUD\Programming Adviced\Course 19\DVDL Project\3 Tier Architecture DVDL\Presentation_Layer_DVLD\obj\Debug\Presentation_Layer_DVLD.csproj.AssemblyReference.cache
+E:\DR MOHAMMED ABO_HADHOUD\Programming Adviced\Course 19\DVDL Project\3 Tier Architecture DVDL\Presentation_Layer_DVLD\obj\Debug\Presentation_Layer_DVLD.csproj.CoreCompileInputs.cache
+E:\DR MOHAMMED ABO_HADHOUD\Programming Adviced\Course 19\DVDL Project\3 Tier Architecture DVDL\Presentation_Layer_DVLD\obj\Debug\Presenta.F3D589C1.Up2Date
+E:\DR MOHAMMED ABO_HADHOUD\Programming Adviced\Course 19\DVDL Project\3 Tier Architecture DVDL\Presentation_Layer_DVLD\obj\Debug\Presentation_Layer_DVLD.exe
+E:\DR MOHAMMED ABO_HADHOUD\Programming Adviced\Course 19\DVDL Project\3 Tier Architecture DVDL\Presentation_Layer_DVLD\obj\Debug\Presentation_Layer_DVLD.pdb
